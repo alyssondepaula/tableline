@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #121212;
+}
+
+.app-container {
+  padding: 24px 48px;
+}
+
+.timeline-wrapper {
+  max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
+  background-color: #000000;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #333;
+  user-select: none;
+  padding: 8px 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline-headline {
+  color: #eee;
+  font-size: 24px;
+}
+
+.timeline-scroll-container {
+  overflow-x: auto;
+  padding: 8px;
+}
+
+.timeline-header {
+  display: flex;
+}
+
+.timeline-day {
+  width: 60px;
+  text-align: center;
+  font-size: 10px;
+  border-right: 1px solid #eee;
+  color: #eee;
+}
+
+.timeline-lanes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.timeline-lane {
+  margin-top: 12px;
+  ;
+}
+
+.timeline-lane-name {
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #eeeeee
+}
+
+.timeline-lane-content {
+  position: relative;
+  height: 40px;
+  border: 0.5px solid #ccc;
+  border-radius: 99999px;
+  background-color: #ccc;
+  overflow: hidden;
+}
+
+.timeline-event {
+  position: absolute;
+  height: 90%;
+  background-color: #9956f6;
+  color: white;
+  padding: 2px 0px;
+  font-size: 12px;
+  border-radius: 9999px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.timeline-controls {
+  background-color: #9956f660;
+  padding: 10px 16px;
+  margin: 8px 0px 8px 0px;
+  gap: 16px;
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  border-radius: 16px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+  align-self: center;
+}
+
+.arrow-button {
+  background-color: #9956f6;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  font-size: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.arrow-button:hover {
+  background-color: #9956f660;
+  transform: scale(1.1);
+}
+
+.arrow-button:active {
+  transform: scale(0.95);
+}
